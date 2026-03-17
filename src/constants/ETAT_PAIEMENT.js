@@ -1,0 +1,6 @@
+const ETAT_PAIEMENT ={
+ VENTE_DIRECT:0,
+ RECOUVERMENT:1
+ 
+}
+export default ETAT_PAIEMENT

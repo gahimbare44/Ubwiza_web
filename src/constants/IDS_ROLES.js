@@ -1,0 +1,13 @@
+
+const IDS_ROLES = {
+    ADMINISTRATION: 1,
+    PARAMETRE: 2,
+    GERER: 3,
+    RAPPORTS: 4,
+    APPROVISIONNEMENTS: 5,
+    COMPTABILITES: 6,
+    VENTES: 7,
+
+}
+
+export default IDS_ROLES
